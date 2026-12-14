@@ -15,7 +15,8 @@ DATA_FILE = "student_grades.txt"
 ESCAPE = object()
 
 def fidy():
-    print("\n '=' * 50 \n")
+    print()
+    print("=" * 50 \n")
 
 
 def get_key():
