@@ -14,10 +14,6 @@ import sys
 DATA_FILE = "student_grades.txt"
 ESCAPE = object()
 
-def fidy():
-    print()
-    print("=" * 50 \n")
-
 
 def get_key():
     """Read one keypress, including ESC, from a terminal."""
@@ -118,7 +114,6 @@ def get_score(prompt):
 
 def add_student(records):
     """Prompt for and append a new student record."""
-    fidy()
     name = read_line("Student name: ")
     if name is ESCAPE:
         return False
@@ -274,7 +269,6 @@ def load_records(filename=DATA_FILE):
 
 def show_menu():
     """Print the main menu."""
-    fidy()
     print("\nStudent Grade Calculator")
     print("1. Add new student")
     print("2. Display all students")
