@@ -139,7 +139,7 @@ def add_student(records):
         return False
 
     average = calculate_average(test1, test2, test3)
-    records.append({
+    student = {
         "name": name.strip(),
         "id": student_id.strip(),
         "test1": test1,
@@ -147,8 +147,13 @@ def add_student(records):
         "test3": test3,
         "average": average,
         "grade": calculate_grade(average),
-    })
-    print("Student added successfully.")
+    }
+    records.append(student)
+    print("Added student:")
+    print("Name: {}".format(student["name"]))
+    print("ID: {}".format(student["id"]))
+    print("Average grade: {:.2f}".format(student["average"]))
+    print("Letter grade: {}".format(student["grade"]))
     return True
 
 
